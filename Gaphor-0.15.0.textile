@@ -22,7 +22,7 @@ Bugs:
    * create association between 2 classes, move a handle around and connect back to the same class
        - association name is not removed on the diagram
        - properties are destroyed
-      IMHO, we should make reconnection finally work in 0.15.0
+      IMHO, we should make reconnection work, finally
    * FIXED: there are various errors while creating and changing component assembly diagrams
    * FIXED: create dependency with no auto type detection, change type to realization, connect interface and class items with the dependency - type changes to "Dependency", should stay unchaged and no connection shall be allowed
    * cleanup feature items (named, slot, attribute, operation) to use one interface, so on diagram editing works nicely
