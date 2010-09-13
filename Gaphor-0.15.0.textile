@@ -10,7 +10,6 @@ To do before release (what's done see NEWS file)
       - gaphor/adapters/components/tests/test_connector.py
       - gaphor/adapters/tests/test_comment.py
       - gaphor/adapters/tests/test_editor.py
-      - gaphor/adapters/tests/test_grouping.py
       - gaphor/diagram/classes/tests/test_feature.py
       - gaphor/diagram/tests/test_classifier_stereotypes.py
       - gaphor/services/tests/test_copyservice.py
