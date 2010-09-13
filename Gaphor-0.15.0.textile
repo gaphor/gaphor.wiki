@@ -4,7 +4,7 @@ To do before release (what's done see NEWS file)
 
 2. Don't display stereotypes section of element editor when there are no stereotypes.
 
-3. Get rid of tagged values (replaced by stereotypes attributes in UML 2, implemented in Gaphor 0.14.0)
+3. Get rid of tagged values (replaced by stereotypes attributes in UML 2, implemented in Gaphor 0.14.0).
 
 4. Discuss 'relationship' issue.
 
