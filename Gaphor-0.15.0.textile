@@ -4,10 +4,8 @@
 
 2. Namespace problem - cannot open test-diagrams/deployments.gaphor.
 
-3. Icon for subsystem item.
+3. Association ends shall have unkown navigation by default.
 
-4. Association ends shall have unkown navigation by default.
+4. Update associations for UML 2.2.
 
-5. Update associations for UML 2.2.
-
-6. What about http://github.com/amolenaar/gaphor/issues#issue/6
+5. What about http://github.com/amolenaar/gaphor/issues#issue/6
