@@ -2,6 +2,6 @@ To do before release (what's done see NEWS file)
 
    # FIXED: Loading older models should be improved due to association end navigability changes.
    # FIXED: Get rid of tagged values (replaced by stereotypes attributes in UML 2, implemented in Gaphor 0.14.0).
-   # IN PROGRESS: Update data model to next version
+   # FIXED: Update data model to next version
    # Discuss 'relationship' issue.
    # Add more classes to MetaclassNameEditor.CLASSES list.
