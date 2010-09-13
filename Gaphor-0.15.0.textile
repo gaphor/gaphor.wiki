@@ -19,4 +19,4 @@ Bugs:
    * create association between 2 classes, move a handle around and connect back to the same class
        - association name is preserved
        - properties are destroyed
-   * there are various errors while creating and changing component assembly diagrams
+   * FIXED: there are various errors while creating and changing component assembly diagrams
