@@ -1,5 +1,7 @@
 1. Loading older models should be improved due to association end navigability changes.
 
-2. Get rid of tagged values (replaced by stereotypes attributes in UML 2, implemented in Gaphor 0.14.0)
+2. Don't display stereotypes section of element editor when there are no stereotypes.
 
-3. Discuss 'relationship' issue.
+3. Get rid of tagged values (replaced by stereotypes attributes in UML 2, implemented in Gaphor 0.14.0)
+
+4. Discuss 'relationship' issue.
