@@ -1,4 +1,5 @@
-
 1. Loading older models should be improved due to association end navigability changes.
 
-2. Discuss 'relationship' issue.
+2. Get rid of tagged values (replaced by stereotypes attributes in UML 2, implemented in Gaphor 0.14.0)
+
+3. Discuss 'relationship' issue.
