@@ -6,7 +6,7 @@ To do before release (what's done see NEWS file)
    # DONE: Discuss 'relationship' issue.
    # DONE: Add more classes to MetaclassNameEditor.CLASSES list.
    # Not all unit tests pass.
-   # Check undo behaviour, esp. in relationship with removal of connected items (e.g. Classes)
+   # DONE: Check undo behaviour, esp. in relationship with removal of connected items (e.g. Classes)
 
 Bugs:
    * FIXED: add two classes, connect them with association, remove one of the classes - assertion error (gaphas level)
