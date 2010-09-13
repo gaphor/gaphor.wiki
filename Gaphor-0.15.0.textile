@@ -2,6 +2,4 @@
 
 2. Loading older models should be improved due to association end navigability changes.
 
-3. What about http://github.com/amolenaar/gaphor/issues#issue/6
-
-4. Discuss 'relationship' issue.
+3. Discuss 'relationship' issue.
