@@ -31,8 +31,8 @@ Bugs:
        - comment line
        - message
        - DONE: dependency
-       - generalization
-       - implementation
+       - DONE: generalization
+       - DONE: implementation
        - connector
        - DONE: include (use cases)
        - DONE: exclude (use cases)
