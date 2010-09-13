@@ -16,5 +16,5 @@ Bugs:
    * FIXED: create an association between 2 nodes or components - association end is shown at the very top of the tree
    * editing attributes and operations of a class is not working properly
    * create association between 2 classes, move a handle around and connect back to the same class
-      * association name is preserved
-      * properties are destroyed
+       - association name is preserved
+       - properties are destroyed
