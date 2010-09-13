@@ -5,3 +5,11 @@ To do before release (what's done see NEWS file)
    # FIXED: Update data model to next version
    # DONE: Discuss 'relationship' issue.
    # Add more classes to MetaclassNameEditor.CLASSES list.
+
+Bugs:
+   * add two classes, connect them with association, remove one of the classes - assertion error (gaphas level)
+   * connect two items with a line, enter property editor, make the line horizontal - problems on gaphas level
+   * items are not updated, when stereotype no longer extends a class (i.e. remove the stereotype or extension line)
+   * slots of instance specification (due to applied stereotype) are not removed if stereotype's attribute is removed
+   * if swimlane is removed from its parent swimlane, then actions shall be ungroupped, too
+   * create an association between 2 nodes or components - association end is shown at the very top of the tree
