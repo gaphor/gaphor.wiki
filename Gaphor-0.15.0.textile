@@ -30,7 +30,7 @@ Bugs:
        - associations
        - comment line
        - message
-       - dependency
+       - DONE: dependency
        - generalization
        - implementation
        - connector
