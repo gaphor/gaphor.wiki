@@ -1,5 +1,4 @@
-1. Namespace problem - cannot open test-diagrams/deployments.gaphor.
 
-2. Loading older models should be improved due to association end navigability changes.
+1. Loading older models should be improved due to association end navigability changes.
 
-3. Discuss 'relationship' issue.
+2. Discuss 'relationship' issue.
