@@ -20,3 +20,4 @@ Bugs:
        - association name is preserved
        - properties are destroyed
    * FIXED: there are various errors while creating and changing component assembly diagrams
+   * create dependency with no auto type detection, change type to realization, connect interface and class items with the dependency - type changes to "Dependency", should stay unchaged and no connection shall be allowed
