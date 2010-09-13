@@ -21,4 +21,4 @@ Bugs:
        - properties are destroyed
    * FIXED: there are various errors while creating and changing component assembly diagrams
    * create dependency with no auto type detection, change type to realization, connect interface and class items with the dependency - type changes to "Dependency", should stay unchaged and no connection shall be allowed
-   * cleanup feature items (named, slot, attribute, operations) to use one interface, so on diagram editing works nicely
+   * cleanup feature items (named, slot, attribute, operation) to use one interface, so on diagram editing works nicely
