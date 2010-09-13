@@ -28,7 +28,7 @@ Bugs:
        - DONE: flows
        - DONE: state transitions
        - associations
-       - comment line
+       - SV: comment line
        - message
        - DONE: dependency
        - DONE: generalization
