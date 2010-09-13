@@ -12,5 +12,5 @@ Bugs:
    * connect two items with a line, enter property editor, make the line horizontal - problems on gaphas level
    * FIXED: items are not updated, when stereotype no longer extends a class (i.e. remove the stereotype or extension line)
    * FIXED: slots of instance specification (due to applied stereotype) are not removed if stereotype's attribute is removed
-   * if swimlane is removed from its parent swimlane, then actions shall be ungroupped, too
+   * FIXED: if swimlane is removed from its parent swimlane, then actions shall be ungroupped, too
    * create an association between 2 nodes or components - association end is shown at the very top of the tree
