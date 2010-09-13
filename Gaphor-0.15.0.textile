@@ -10,7 +10,6 @@ To do before release (what's done see NEWS file)
       - gaphor/adapters/components/tests/test_connector.py
       - gaphor/adapters/tests/test_comment.py
       - gaphor/diagram/tests/test_classifier_stereotypes.py
-      - gaphor/services/tests/test_copyservice.py
       - gaphor/services/tests/test_sanitizerservice.py
    # DONE: Check undo behaviour, esp. in relationship with removal of connected items (e.g. Classes)
 
