@@ -26,4 +26,4 @@ Bugs:
    * FIXED: there are various errors while creating and changing component assembly diagrams
    * FIXED: create dependency with no auto type detection, change type to realization, connect interface and class items with the dependency - type changes to "Dependency", should stay unchaged and no connection shall be allowed
    * cleanup feature items (named, slot, attribute, operation) to use one interface, so on diagram editing works nicely
-   * interaction diagrams problems (not possible to add multiple messages, lifeline lifetime problems after message disconnection, etc), see also http://gaphor.lighthouseapp.com/projects/39230/tickets/21-model-elements-are-not-deleted-on-item-removaldisconnect
+   * FIXED: interaction diagrams problems (not possible to add multiple messages, lifeline lifetime problems after message disconnection, etc), see also http://gaphor.lighthouseapp.com/projects/39230/tickets/21-model-elements-are-not-deleted-on-item-removaldisconnect
