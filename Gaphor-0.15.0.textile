@@ -1,0 +1,13 @@
+1. Namespace problem
+
+    nosetests gaphor/adapters/tests/test_grouping.py
+
+2. Namespace problem - cannot open test-diagrams/deployments.gaphor.
+
+3. Icon for subsystem item.
+
+4. Association ends shall have unkown navigation by default.
+
+5. Update associations for UML 2.2.
+
+6. What about http://github.com/amolenaar/gaphor/issues#issue/6
