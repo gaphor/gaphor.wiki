@@ -1,4 +1,4 @@
-= Welcome to the Gaphor wiki =
+Welcome to the Gaphor wiki
 
 Visit the official website at: "http://gaphor.sourceforge.net":http://gaphor.sourceforge.net
 
