@@ -1,10 +1,12 @@
 Welcome to the Gaphor wiki
 
-Visit the official website at: "http://gaphor.sourceforge.net":http://gaphor.sourceforge.net
+Visit the official website at: 
 
-The mailing list is hosted at "Google Groups":http://groups.google.com/group/gaphor-dev
+  http://gaphor.sourceforge.net
 
-Questions, remarks and praise can be send to our mailing list: "gaphor-dev@googlegroups.com":mailto:gaphor-dev@googlegroups.com
+The mailing list is hosted at [Google Groups](http://groups.google.com/group/gaphor-dev)
 
-We use Lighthouse as ticketing system: http://gaphor.lighthouseapp.com/projects/39230-gaphor/overview.
+Questions, remarks and praise can be send to our mailing list: [gaphor-dev@googlegroups.com](mailto:gaphor-dev@googlegroups.com)
+
+Issues and enhancements can be posted at [Lighthouse](http://gaphor.lighthouseapp.com/projects/39230-gaphor/overview).
 
