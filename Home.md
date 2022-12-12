@@ -1,5 +1,5 @@
 Welcome to the Gaphor wiki
 
-Visit the official website at: 
+Visit the official website at: https://gaphor.org
 
-  https://gaphor.readthedocs.io/en/latest/
+Project documentation can be found at: https://gaphor.readthedocs.io/en/latest/
